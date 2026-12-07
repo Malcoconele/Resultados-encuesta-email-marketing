@@ -1,0 +1,185 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Email marketing jóvenes</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+:root{
+  /* Layout: single reading column, summary tiles first, then one section per theme with horizontal bar charts */
+  --bg:#f5f6f8; --surface:#ffffff; --fg:#14202b; --muted:#5b6876; --line:#dde2e8;
+  --accent:#0e7490; --accent-soft:#a9cdd8; --track:#e8ecf0; --warn:#b4531a;
+  --font-display:'Space Grotesk',system-ui,sans-serif; --font-body:'Inter',system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0f161d; --surface:#161f28; --fg:#e8edf2; --muted:#9aa8b6; --line:#27333f;
+  --accent:#4fb8d1; --accent-soft:#2c5666; --track:#22303b; --warn:#e58a50; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f161d; --surface:#161f28; --fg:#e8edf2; --muted:#9aa8b6; --line:#27333f;
+  --accent:#4fb8d1; --accent-soft:#2c5666; --track:#22303b; --warn:#e58a50; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:15px;line-height:1.55;
+  padding-block:32px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:920px;margin:0 auto;display:flex;flex-direction:column;gap:40px}
+h1,h2,h3{font-family:var(--font-display);text-wrap:balance;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.1}
+h2{font-size:22px;margin-bottom:4px}
+h3{font-size:15px;font-weight:600;font-family:var(--font-body);line-height:1.35}
+.eyebrow{text-transform:uppercase;letter-spacing:.09em;font-size:12px;color:var(--accent);font-weight:600}
+.lede{color:var(--muted);max-width:62ch;margin:10px 0 0}
+.meta{display:flex;gap:8px 20px;flex-wrap:wrap;margin-top:16px;color:var(--muted);font-size:13px}
+.meta b{color:var(--fg);font-variant-numeric:tabular-nums}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:16px;min-width:0}
+.tile .n{font-family:var(--font-display);font-size:36px;font-weight:600;line-height:1;color:var(--accent);font-variant-numeric:tabular-nums}
+.tile p{margin:8px 0 0;font-size:13.5px;color:var(--muted)}
+section>p.sub{color:var(--muted);margin:0 0 16px;max-width:62ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:12px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:18px;min-width:0;display:flex;flex-direction:column;gap:14px}
+.qn{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.bars{display:flex;flex-direction:column;gap:9px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 10px;align-items:baseline}
+.row .lab{font-size:13.5px;min-width:0}
+.row .val{font-size:13px;font-variant-numeric:tabular-nums;color:var(--muted);white-space:nowrap}
+.row .val b{color:var(--fg);font-weight:600}
+.track{grid-column:1/-1;height:10px;background:var(--track);border-radius:3px;overflow:hidden}
+.fill{height:100%;background:var(--accent-soft);border-radius:3px}
+.fill.top{background:var(--accent)}
+.cols{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;align-items:end;height:170px}
+.col{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;gap:4px;min-width:0}
+.col .bar{width:100%;background:var(--accent-soft);border-radius:3px 3px 0 0}
+.col .bar.top{background:var(--accent)}
+.col .v{font-size:12.5px;font-variant-numeric:tabular-nums;font-weight:600}
+.colx{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:-6px}
+.colx div{text-align:center;font-family:var(--font-display);font-weight:600;font-size:15px}
+.legend{font-size:12.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:2px 14px}
+.stack{display:flex;height:34px;border-radius:4px;overflow:hidden;gap:2px}
+.stack div{display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;color:#fff;font-variant-numeric:tabular-nums;min-width:0}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:12px}
+blockquote{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:16px;font-size:14px;min-width:0}
+blockquote span{display:block;margin-top:8px;font-size:12px;color:var(--muted)}
+.note{font-size:12.5px;color:var(--muted);max-width:70ch}
+footer{font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+
+<div class="wrap">
+<header>
+  <div class="eyebrow">Encuesta · Resultados</div>
+  <h1>El email marketing entre los jóvenes</h1>
+  <p class="lede">Cómo reciben, abren y valoran los jóvenes los correos comerciales de las marcas, según 40 respuestas a un cuestionario de 15 preguntas.</p>
+  <div class="meta"><span><b>40</b> respuestas</span><span>Recogidas el <b>30 nov 2026</b></span><span>Mayoría de <b>21-22 años</b> (55%)</span></div>
+</header>
+
+<div class="tiles">
+  <div class="tile"><div class="n">95%</div><p>recibe correos comerciales todos los días</p></div>
+  <div class="tile"><div class="n">65%</div><p>no abre casi nunca los correos de marcas (o no los abre nunca)</p></div>
+  <div class="tile"><div class="n">65%</div><p>cree que las marcas envían demasiados correos</p></div>
+  <div class="tile"><div class="n">78%</div><p>ha dejado de recibir correos de una marca por resultar molestos</p></div>
+  <div class="tile"><div class="n">45%</div><p>elige los descuentos y promociones como contenido más interesante</p></div>
+  <div class="tile"><div class="n">70%</div><p>valora la personalización si el contenido es relevante</p></div>
+</div>
+
+<section>
+  <h2>Quiénes respondieron y cómo usan el correo</h2>
+  <p class="sub">Perfil joven, con el móvil como dispositivo principal.</p>
+  <div class="grid">
+    <div class="card"><div><div class="qn">Pregunta 1</div><h3>Edad</h3></div><div class="bars" id="q1"></div></div>
+    <div class="card"><div><div class="qn">Pregunta 6</div><h3>Dispositivo principal para consultar el correo</h3></div><div class="bars" id="q6"></div></div>
+    <div class="card"><div><div class="qn">Pregunta 2</div><h3>Frecuencia de uso del correo</h3></div><div class="bars" id="q2"></div></div>
+    <div class="card"><div><div class="qn">Pregunta 3</div><h3>Frecuencia con la que recibe correos comerciales</h3></div><div class="bars" id="q3"></div></div>
+  </div>
+</section>
+
+<section>
+  <h2>Qué hacen con los correos comerciales</h2>
+  <p class="sub">La mayoría los ignora o decide por el asunto. Casi nadie los lee entero.</p>
+  <div class="grid">
+    <div class="card"><div><div class="qn">Pregunta 4</div><h3>Qué hace al recibir un correo comercial</h3></div><div class="bars" id="q4"></div></div>
+    <div class="card"><div><div class="qn">Pregunta 5</div><h3>Con qué frecuencia abre los correos comerciales</h3></div><div class="bars" id="q5"></div></div>
+  </div>
+</section>
+
+<section>
+  <h2>Qué opinan: exceso, spam y molestias</h2>
+  <p class="sub">Dos de cada tres creen que se envían demasiados y la mitad los considera bastante o casi siempre spam.</p>
+  <div class="grid">
+    <div class="card"><div><div class="qn">Pregunta 7</div><h3>¿Envían demasiados correos las marcas?</h3></div><div class="bars" id="q7"></div></div>
+    <div class="card"><div><div class="qn">Pregunta 8</div><h3>Hasta qué punto es spam (1 = nada, 5 = siempre)</h3></div>
+      <div class="cols" id="q8"></div><div class="colx"><div>1</div><div>2</div><div>3</div><div>4</div><div>5</div></div>
+      <div class="legend"><span>3 · Depende de la marca y del contenido</span><span>4 · Bastante spam</span><span>5 · Prácticamente siempre</span></div>
+    </div>
+    <div class="card"><div><div class="qn">Pregunta 9</div><h3>Lo que más molesta de los correos comerciales</h3></div><div class="bars" id="q9"></div></div>
+    <div class="card"><div><div class="qn">Pregunta 10</div><h3>¿Ha dejado de recibir correos de una marca por molestos?</h3></div><div class="bars" id="q10"></div></div>
+  </div>
+</section>
+
+<section>
+  <h2>Qué funciona</h2>
+  <p class="sub">Descuentos y contenido ajustado a sus intereses concentran el interés.</p>
+  <div class="grid">
+    <div class="card"><div><div class="qn">Pregunta 11</div><h3>Tipo de correo comercial más interesante</h3></div><div class="bars" id="q11"></div></div>
+    <div class="card"><div><div class="qn">Pregunta 12</div><h3>Qué le haría abrir un correo de una marca</h3></div><div class="bars" id="q12"></div></div>
+    <div class="card"><div><div class="qn">Pregunta 13</div><h3>¿Le interesan los correos personalizados?</h3></div><div class="bars" id="q13"></div></div>
+    <div class="card"><div><div class="qn">Pregunta 14</div><h3>Frecuencia adecuada por marca</h3></div><div class="bars" id="q14"></div></div>
+  </div>
+</section>
+
+<section>
+  <h2>Qué debería hacer una marca, con sus palabras</h2>
+  <p class="sub">Pregunta 15, respuesta abierta. Agrupadas por tema; una misma respuesta puede mencionar más de uno.</p>
+  <div class="grid" style="margin-bottom:12px">
+    <div class="card"><div><h3>Temas mencionados</h3></div><div class="bars" id="q15"></div>
+      <p class="note" style="margin:0">Clasificación manual de las 40 respuestas.</p></div>
+    <div class="card"><div><h3>Personalización vs. privacidad</h3><div class="qn">Resumen de la pregunta 13</div></div>
+      <div class="stack" id="stk"></div>
+      <div class="legend" id="stkleg"></div>
+      <p class="note" style="margin:0">Solo 4 de 40 personas (10%) dicen que la personalización les incomoda por privacidad.</p></div>
+  </div>
+  <div class="quotes">
+    <blockquote>“Moderar la cantidad de correos que envían y no promocionar todo lo que hacen, sino solo lo que le pueda interesar a la persona.”<span>Respuesta 23</span></blockquote>
+    <blockquote>“Cuanto más específica la promoción, mejor está tallada para el cliente final.”<span>Respuesta 17</span></blockquote>
+    <blockquote>“Como ya estoy acostumbrada a que todos los correos de marcas que recibo son spam, los ignoro automáticamente.”<span>Respuesta 32</span></blockquote>
+    <blockquote>“Que al leerlo beneficiara al comprador en algo, ya sean puntos, descuentos…”<span>Respuesta 38</span></blockquote>
+  </div>
+</section>
+
+<footer>Fuente: formulario «El email marketing entre los jóvenes», 40 respuestas. Los porcentajes se calculan sobre 40 y pueden no sumar 100 por redondeo. Muestra pequeña y no aleatoria: sirve como orientación, no como dato representativo.</footer>
+</div>
+
+<script>
+var N=40;
+function pct(v){return Math.round(v/N*100)}
+function bars(id,data,opts){
+  opts=opts||{};
+  var el=document.getElementById(id); if(!el)return;
+  var items=data.slice(); if(!opts.ordered) items.sort(function(a,b){return b[1]-a[1]});
+  var max=Math.max.apply(null,items.map(function(d){return d[1]}));
+  el.innerHTML=items.map(function(d){
+    var top=d[1]===max;
+    return '<div class="row"><span class="lab">'+d[0]+'</span><span class="val"><b>'+pct(d[1])+'%</b> · '+d[1]+'</span>'+
+    '<div class="track"><div class="fill'+(top?' top':'')+'" style="width:'+(d[1]/max*100)+'%"></div></div></div>';
+  }).join('');
+}
+bars('q1',[['18-20 años',10],['21-22 años',22],['23-24 años',5],['25 años o más',3]],{ordered:1});
+bars('q6',[['Móvil',32],['Ordenador',7],['Tablet',1]]);
+bars('q2',[['Varias veces al día',25],['Una vez al día',6],['Varias veces a la semana',8],['Casi nunca',1]],{ordered:1});
+bars('q3',[['Todos los días',38],['Varias veces a la semana',2]]);
+bars('q4',[['Lo ignoro directamente',21],['Leo el asunto y decido si me interesa',16],['Me doy de baja de la lista',2],['Lo abro y lo leo',1]]);
+bars('q5',[['Nunca',6],['Casi nunca',20],['Algunas veces',10],['Muchas veces',3],['Siempre o casi siempre',1]],{ordered:1});
+bars('q7',[['Sí, demasiados',26],['Algunos envían demasiados',13],['No, la frecuencia es adecuada',1]]);
+bars('q9',[['Recibir demasiados correos',19],['Que sean repetitivos',10],['Que parezcan demasiado publicitarios',5],['Que no tengan relación con mis intereses',3],['Nada en particular',2],['Que utilicen mis datos personales',1]]);
+bars('q10',[['Sí, muchas veces',18],['Sí, alguna vez',13],['No recuerdo',7],['No, nunca',2]],{ordered:1});
+bars('q11',[['Descuentos y promociones',18],['Recomendaciones personalizadas',8],['Ninguno',5],['Invitaciones a eventos y experiencias',4],['Consejos, tutoriales o contenido informativo',3],['Lanzamientos de nuevos productos',2]]);
+bars('q12',[['Un descuento atractivo',16],['Productos relacionados con mis intereses',8],['Que sea una marca que me gusta',6],['Un asunto llamativo',5],['Información exclusiva',3],['Otro motivo',2]]);
+bars('q13',[['Sí, siempre que sean relevantes',23],['Sí, me gusta',5],['Me resulta indiferente',5],['Me incomoda por privacidad',4],['No, prefiero correos generales',3]]);
+bars('q14',[['Dos o tres veces al mes',13],['Una vez a la semana',10],['Solo con novedades o promociones importantes',8],['Una vez al mes',5],['Varias veces a la semana',4]]);
+bars('q15',[['Personalizar y ajustar a mis intereses',18],['Enviar menos y no repetirse',15],['Descuentos e incentivos',6],['Asunto llamativo o contenido distinto',6],['Nada, no sabe o sin respuesta',5]]);
+// spam scale
+var sc=[0,3,17,13,7],mx=17;
+document.getElementById('q8').innerHTML=sc.map(function(v,i){
+  return '<div class="col"><span class="v">'+(v?pct(v)+'%':'0%')+'</span><div class="bar'+(v===mx?' top':'')+'" style="height:'+(v/mx*130)+'px"></div></div>';
+}).join('');
+// stacked p13
+var st=[['Sí (relevantes o me gusta)',28,'#0e7490'],['Indiferente',5,'#7a8794'],['Prefiere generales',3,'#8a6d3b'],['Incomoda por privacidad',4,'#b4531a']];
+document.getElementById('stk').innerHTML=st.map(function(s){return '<div style="flex:'+s[1]+';background:'+s[2]+'">'+pct(s[1])+'%</div>'}).join('');
+document.getElementById('stkleg').innerHTML=st.map(function(s){return '<span><span style="display:inline-block;width:9px;height:9px;border-radius:2px;background:'+s[2]+';margin-right:5px"></span>'+s[0]+' · '+s[1]+'</span>'}).join('');
+</script>
+
+</body></html>
